@@ -5,8 +5,8 @@ This directory contains Architectural Decision Records (ADRs) documenting the hi
 ## ADR Index
 
 | ID | Title | Status | Key Trade-off / Summary |
-| :--- | :--- | :--- | :--- | :--- |
-| ADR-0001 | Evidence-Backed Field Provenance & Strict Schema Validation | Accepted | Increases JSON payload size and requires per-tier bbox normalization in exchange for verifiable grounding, HITL UI highlighting, and Decimal precision |
+| :--- | :--- | :--- | :--- |
+| [ADR-0001](./0001-evidence-backed-field-provenance-and-validation.md) | Evidence-Backed Field Provenance & Strict Schema Validation | Accepted | Larger JSON payloads and per-tier coordinate normalization, in exchange for verifiable source grounding, HITL highlights, and exact `Decimal` math. |
 
 ## Status Definitions
 
